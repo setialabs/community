@@ -22,7 +22,7 @@ open and searchable for anyone who comes along later with the same question.
 
 ## Code of conduct
 
-Everyone taking part here is expected to follow the [code of conduct](CODE_OF_CONDUCT.md), so this stays
+Everyone taking part here is expected to follow the [code of conduct](https://github.com/setialabs/.github/blob/main/CODE_OF_CONDUCT.md), so this stays
 a welcoming place to ask, share and learn.
 
 ## Get in touch
