@@ -20,6 +20,11 @@ open and searchable for anyone who comes along later with the same question.
 | [Show and tell](https://github.com/setialabs/community/discussions/categories/show-and-tell) | Something you've made and want to share |
 | [General](https://github.com/setialabs/community/discussions/categories/general) | Anything that doesn't fit elsewhere |
 
+## Code of conduct
+
+Everyone taking part here is expected to follow the [code of conduct](CODE_OF_CONDUCT.md), so this stays
+a welcoming place to ask, share and learn.
+
 ## Get in touch
 
 For anything that doesn't belong in a public thread, email
